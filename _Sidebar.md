@@ -64,10 +64,4 @@
  <tr>
   <td><a href="https://github.com/ayayalar/DotNetRuleEngine/wiki/Dependency-Injection-(Autofac)">Dependency Injection (Autofac)</a></td>
  </tr>
- <tr>
-  <td><a href="https://github.com/ayayalar/DotNetRuleEngine/wiki/Trace-Message">Trace Message</a></td>
- </tr>
- <tr>
-  <td><a href="https://github.com/ayayalar/DotNetRuleEngine/wiki/Extensions">Extensions</a></td>
- </tr>
 </table>
