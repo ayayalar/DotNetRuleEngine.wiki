@@ -28,7 +28,7 @@ class UpdatePromoCode : Rule<Order>
         IsReactive = true;
 
         // Specify rule to react to
-        ObserveRule = typeof(UpdateShipping);
+        ObserveRule<UpdateShipping>();
     }
 
     public override IRuleResult Invoke()
