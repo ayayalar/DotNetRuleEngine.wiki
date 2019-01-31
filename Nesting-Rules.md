@@ -2,7 +2,7 @@ Rules can nest other rule(s).
 
 *Recommended for creating family of rules, logical groups, etc.*
 
-<table><tr><td>Must be set in the <code>Initialize</code> method.</td></tr></table>
+<table><tr><td>Must be configured in the <code>Initialize</code> method.</td></tr></table>
 <table><tr><td>Use option <code>Configuration.InvokeNestedRulesFirst</code> to invoke nested rule(s) before the containing rule.</td></tr></table>
 
 ###### Example ######
