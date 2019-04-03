@@ -1,4 +1,4 @@
-> DotNetRuleEngine allows you to write your code as series of rules to keep your code clean and structured. Supports both **synchronous** and **asynchronous** execution and it adheres to **S.O.L.I.D**.
+> DotNetRuleEngine allows you to write your code as series of rules to keep your code clean and structured. Supports both **synchronous** and **asynchronous** patterns and it adheres to **S.O.L.I.D**.
 
 
 ### A few reasons use DotNetRuleEngine ###
