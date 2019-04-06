@@ -24,7 +24,7 @@ class HandleUpdateShippingException : Rule<Order>
         IsExceptionHandler = true;
 
         // Specify rule to monitor for exceptions.
-        ObserveRule = typeof(UpdateShipping);
+        ObserveRule<UpdateShipping>();
     }
 
     public override IRuleResult Invoke()
