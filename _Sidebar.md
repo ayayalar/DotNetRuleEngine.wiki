@@ -62,6 +62,6 @@
  <tr>
   <td><a href="https://github.com/ayayalar/DotNetRuleEngine/wiki/Dependency-Resolver">Dependency Resolver</a></td>
  <tr>
-  <td><a href="https://github.com/ayayalar/DotNetRuleEngine/wiki/Dependency-Injection-(Autofac)">Dependency Injection</a></td>
+  <td><a href="https://github.com/ayayalar/DotNetRuleEngine/wiki/Dependency-Injection">Dependency Injection</a></td>
  </tr>
 </table>
