@@ -68,7 +68,8 @@ class UpdateTrackingNumber : Rule<Order>
 
 ```csharp
 // Dependency Resolver resolves UpdateTrackingNumber instance 
-var re = RuleEngine<Order>.GetInstance(new Order(), new DependencyResolver())
-.ApplyRules(typeof(UpdateTrackingNumber))
-.Execute()
+var ruleEngine = RuleEngine<Order>.GetInstance(new Order(), new DependencyResolver());
+
+ruleEngine.AddRule<UpdateTrackingNumber>();
+ruleEngine.Execute()
 ```
