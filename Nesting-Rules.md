@@ -15,7 +15,10 @@ class QualifiesForFreeShipping: Rule<Order>
         Configuration.InvokeNestedRulesFirst = true; // default is false
 
         // Add nested rule(s)
-        AddRules(new AmountGreaterThan50Dollars());
+        AddRule(new AmountGreaterThan50Dollars());
+
+       // If you use DI
+       // AddRule<AmountGreaterThan50Dollars>();
     }
 
     public override IRuleResult Invoke() => 
@@ -49,7 +52,8 @@ class Order
 *Note that **only** ```QualifiesForFreeShipping``` rule is passed to RuleEngine since ```AmountGreaterThan50Dollars``` rule is nested and automatically included.*
 
 ```csharp    
-var ruleResults = RuleEngine<Order>.GetInstance(order)
-    .ApplyRules(new QualifiesForFreeShipping())
-    .Execute()
+var ruleEngine = RuleEngine<Order>.GetInstance(order);
+    ruleEngine.AddRule(new QualifiesForFreeShipping()) 
+    // If you have DI, ruleEngine.AddRule<QualifiesForFreeShipping>();
+    ruleEngine.Execute()
 ```
