@@ -13,6 +13,8 @@ Nuget package available at: [DotNetRuleEngine](https://www.nuget.org/packages/Do
 PM> Install-Package DotNetRuleEngine
 ```
 
+[![Build Status](https://dev.azure.com/ayayalar/ayayalar/_apis/build/status/ayayalar.DotNetRuleEngine?branchName=master)](https://dev.azure.com/ayayalar/ayayalar/_build/latest?definitionId=1&branchName=master)
+
 ## Example
 
 #### Create Rule(s)
