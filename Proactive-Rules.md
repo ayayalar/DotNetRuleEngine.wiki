@@ -13,7 +13,7 @@ class UpdateShipping : Rule<Order>
     public override IRuleResult Invoke()
     {
         Model.FreeShipping = true;
-        return null
+        return null;
     }
 }
 ```
@@ -33,7 +33,7 @@ class UpdatePromoCode : Rule<Order>
     public override IRuleResult Invoke()
     {
         Model.PromoCode = "156485";
-        return null
+        return null;
     }
 }
 ```
