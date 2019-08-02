@@ -5,7 +5,7 @@
 - Adheres to S.O.L.I.D
 - Testable code.
 - Encapsulates varying behavior. Such as business rules.
-- (A)synchronous support
+- (A)synchronous/Parallel support
 - Reactive support
 - Built-in DI
 
