@@ -5,6 +5,9 @@
 - Adheres to S.O.L.I.D
 - Testable code.
 - Encapsulates varying behavior. Such as business rules.
+- (A)synchronous support
+- Reactive support
+- Built-in DI
 
 Nuget package available at: [DotNetRuleEngine](https://www.nuget.org/packages/DotNetRuleEngine "DotNetRuleEngine")
 
