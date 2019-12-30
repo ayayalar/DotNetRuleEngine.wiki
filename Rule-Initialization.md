@@ -1,5 +1,4 @@
-```Initialize``` or ```InitializeAsync``` methods meant to be used for rule engine related initializations. Such as, setting up the configuration options ```Constraint```, ```ExecutionOrder```, etc.
-
+`Initialize` or `InitializeAsync` methods used for rule-engine related initializations, such as setting up the configuration options `Constraint`, `ExecutionOrder`, etc.
 
 ###### Example
 
