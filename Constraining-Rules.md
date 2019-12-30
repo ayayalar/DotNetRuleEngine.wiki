@@ -1,4 +1,4 @@
-`Constraint` option determines whether the rule should be invoked or not.
+`Constraint` option checks whether the rule should be invoked or not.
 
 <table><tr><td>Must be set in the <code>Initialize</code>, or the <code>InitializeAsync</code> method.</td></tr></table>
 
