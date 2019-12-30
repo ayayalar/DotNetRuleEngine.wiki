@@ -4,7 +4,7 @@ Set the ```IsGlobalExceptionHandler``` option to `true` to mark the rule as `Glo
 
 <table><tr><td>Must be set in the <code>Initialize</code> method.</td></tr></table>
 <table><tr><td>Only one <code>GlobalExceptionHandler</code> can be defined in a given RuleEngine instance.</td></tr></table>
-<table><tr><td><code>GlobalExceptionHandler</code> won't be invoked if there is already an <a href="https://github.com/ayayalar/DotNetRuleEngine/wiki/ExceptionHandler-Rules">ExceptionHandler</a> rule observe the rule throws an exception.</td></tr></table>
+<table><tr><td><code>GlobalExceptionHandler</code> won't be invoked if there is already an <a href="https://github.com/ayayalar/DotNetRuleEngine/wiki/ExceptionHandler-Rules">ExceptionHandler</a> rule that observes the rule throws an exception.</td></tr></table>
 
 ###### Example ######
 In the following example ```HandleException``` is a `GlobalExceptionHandler`. It'd be invoked when ```UpdateShipping``` rule throws exception.
