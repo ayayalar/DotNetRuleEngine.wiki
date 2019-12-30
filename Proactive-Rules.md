@@ -1,8 +1,8 @@
 A Proactive rule can proact to another rule. Set the ```IsProactive``` flag to true, specify a rule to proact to using ObserveRule property.
 
-* A `Constraint` can be defined in the proactive rule to add a condition whether the rule should be invoked or not.*
+* A `Constraint` can be defined in the proactive rule to add a condition whether the rule should be invoked or not.
 
-<table><tr><td>Must be set in <code>Initialize</code> method.</td></tr></table>
+<table><tr><td>Must be set in the <code>Initialize</code> method.</td></tr></table>
 
 ###### Example ######
 In the following example ```UpdatePromoCode``` is a Proactive Rule. It only gets invoked **before** the ```UpdateShipping``` rule.
