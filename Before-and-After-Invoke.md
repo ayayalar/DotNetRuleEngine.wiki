@@ -1,6 +1,6 @@
 `BeforeInvoke` or `AfterInvoke` gets invoked before and after the ```Invoke``` method.
 
-It is not called if the rule marked as <code>Skip</code> or the <code>Constraint</code> option evaluated to false.</td></tr></table>
+It is not called if the rule marked as <code>Skip</code> or the <code>Constraint</code> (if there are any set on the rule) check failed.</td></tr></table>
 
 
 ###### Example ######
