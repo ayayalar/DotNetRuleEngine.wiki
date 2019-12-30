@@ -1,6 +1,6 @@
-The ExceptionHandler rule can react to unhandled exceptions of another rule. Set the ```IsExceptionHandler``` flag to true, specify a rule to listen using ```ObserveRule``` property. Can be very useful in rollback scenarios.
+An ExceptionHandler rule can react to unhandled exceptions of another rule. Set the ```IsExceptionHandler``` flag to true, specify a rule to listen using ```ObserveRule``` property. It can be instrumental in rollback scenarios.
 
-<table><tr><td>Must be set in <code>Initialize</code> method.</td></tr></table>
+<table><tr><td>Must be set in the <code>Initialize</code> method.</td></tr></table>
 
 ###### Example ######
 In the following example ```HandleUpdateShippingException``` is an ExceptionHandler Rule. It gets invoked only if ```UpdateShipping``` rule throws exception.
