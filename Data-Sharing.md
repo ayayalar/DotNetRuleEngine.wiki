@@ -26,9 +26,9 @@ class UpdateName : Rule<Product>
 }
 ```
 
-> TryGetValue blocks until the value is fetched. Throws ```TimeoutException``` after 15 seconds. (Timeout value can be overwritten).
+> TryGetValue blocks until the value is fetched. Throws ```TimeoutException``` after 15 seconds. (Timeout value is configurable).
 
-> Since synchronous rules invoked serially, you can only share data from the rules that's already been invoked.
+> Since synchronous rules invoked serially, you can only share data from the rules already been executed.
 
 ###### Async Example ######
 ```csharp
