@@ -1,4 +1,4 @@
-Asynchronous rules executed serially in that same order provided to the rule engine unless the `ExecutionOrder` property is specified. It should be used with async programming model.
+Asynchronous rules executed serially in that same order provided to the rule engine unless the `ExecutionOrder` property is specified.
 
 
 ###### Example ######
