@@ -1,6 +1,6 @@
-Nested rules can inherit the constraint from the rule containing them (see example below). However if the constraint is not relevant to a nested rule, you can override it.
+Nested rules can inherit the constraint from the rule containing them (see example below). However, if the constraint is not relevant to a nested rule, you can override it.
 
-<table><tr><td>Must be set in <code>Initialize</code>, or <code>InitializeAsync</code> method.</td></tr></table>
+<table><tr><td>Must be set in the <code>Initialize</code>, or the <code>InitializeAsync</code> method.</td></tr></table>
 
 ###### Example
 
