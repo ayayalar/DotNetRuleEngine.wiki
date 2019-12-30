@@ -1,4 +1,4 @@
-It is invoked before and after the ```Invoke``` method.
+`BeforeInvoke` or `AfterInvoke` is invoked before and after the ```Invoke``` method.
 
 <table><tr><td><code>BeforeInvoke</code> or <code>AfterInvoke</code> methods would not be called if the rule marked as <code>Skip</code> or the <code>Constraint</code> option evaluated to false.</td></tr></table>
 
