@@ -1,8 +1,8 @@
 The Reactive rule can react to another rule. Set the ```IsReactive``` flag to true, specify a rule to react using ```ObserveRule``` property.
 
-*`Constraint` can be defined in the reactive rule to add a condition whether the rule should be invoked or not.*
+* A `Constraint` can be defined in the reactive rule to add a condition whether the rule should be invoked or not.*
 
-<table><tr><td>Must be set in <code>Initialize</code> method.</td></tr></table>
+<table><tr><td>Must be set in the <code>Initialize</code> method.</td></tr></table>
 
 ###### Example ######
 
