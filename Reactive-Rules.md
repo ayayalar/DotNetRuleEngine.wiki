@@ -1,4 +1,4 @@
-A Reactive rule can react to another rule. Set the ```IsReactive``` flag to true, specify a rule to react using ```ObserveRule``` property.
+A Reactive rule can react to another rule. Set the ```IsReactive``` flag to true, specify a rule to react to using ```ObserveRule``` property.
 
 * A `Constraint` can be defined in the reactive rule to add a condition whether the rule should be invoked or not.*
 
