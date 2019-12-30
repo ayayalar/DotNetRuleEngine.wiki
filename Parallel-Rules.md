@@ -1,7 +1,7 @@
 Parallel rules derive from async rules, except they run in parallel. The order of execution is not guaranteed.
 
-<table><tr><td>Parallel rules ignore <code>ExecutionOrder</code> flag.</td></tr></table>
-<table><tr><td>Must be set in <code>Initialize</code> method.</td></tr></table>
+<table><tr><td>Parallel rules ignore the <code>ExecutionOrder</code> flag.</td></tr></table>
+<table><tr><td>Must be set in the <code>Initialize</code> method.</td></tr></table>
 
 ###### Example ######
 
