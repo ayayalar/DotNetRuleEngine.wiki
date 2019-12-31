@@ -4,7 +4,7 @@ Nested Rules can specify `ExecutionOrder`, which is applied at the nested level 
 
 <table>
 <tr><td>
-Parallel rules cannot have both <code>IsParallel</code> and <code>ExecutionOrder</code> specified. Otherwise the parallel option would be ignored.
+Parallel rules cannot have both <code>IsParallel</code> and <code>ExecutionOrder</code> specified. Otherwise, the parallel option is ignored.
 </td></tr>
 </table>
 
