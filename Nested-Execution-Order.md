@@ -1,6 +1,6 @@
-Nested Rules can specify ```ExecutionOrder``` which is only applied at the nested level.
+Nested Rules can specify `ExecutionOrder`, which is applied at the nested level only.
 
-<table><tr><td>Must be set in <code>Initialize</code>, or <code>InitializeAsync</code> method.</td></tr></table>
+<table><tr><td>Must be set in the <code>Initialize</code>, or in the <code>InitializeAsync</code> method.</td></tr></table>
 
 <table>
 <tr><td>
